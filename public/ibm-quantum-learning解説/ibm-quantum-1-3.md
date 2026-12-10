@@ -588,7 +588,7 @@ X、Yそれぞれの確率ベクトル$\ket{\phi}, \ket{\psi}$を用いて
 > \end{aligned}
 > ```
 > 成分で計算した
-> $\begin{pmatrix}\frac{1}{2}\\\frac{1}{2}\end{pmatrix} \otimes \begin{pmatrix}1\\0\end{pmatrix} = \begin{pmatrix}\frac{1}{2}\\0\\\frac{1}{2}\\0\end{pmatrix}$
+> $\begin{pmatrix}\frac{1}{2} \\ \frac{1}{2}\end{pmatrix} \otimes \begin{pmatrix}1 \\ 0\end{pmatrix} = \begin{pmatrix}\frac{1}{2} \\ 0 \\ \frac{1}{2} \\ 0\end{pmatrix}$
 > と一致しますね。
 
 また、各式の2行目から、定数（スカラー）はテンソル積の中を**自由に移動できる**ことが分かります。
