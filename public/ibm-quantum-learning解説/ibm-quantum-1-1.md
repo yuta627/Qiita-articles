@@ -1,5 +1,5 @@
 ---
-title: '【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-1 古典情報の基礎'
+title: '【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-1 単一系の古典情報'
 tags:
   - 初心者
   - 量子コンピュータ
@@ -7,13 +7,11 @@ tags:
   - QISKIT
   - 量子情報
 private: false
-updated_at: '2026-05-01T00:03:24+09:00'
+updated_at: '2026-12-10T14:53:08+09:00'
 id: c7a2e5cb1320dc29a54f
 organization_url_name: null
 slide: false
 ignorePublish: false
-posting_campaign_uuid: null
-agreed_posting_campaign_term: false
 ---
 # 本連載について
 IBM Quantum Learning で学んだことを日本語でわかりやすくまとめて連載しています。詳しくはこちら⇨[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #0 はじめに](https://qiita.com/yutaki0702/items/30549cc80b4b2a515c59)
