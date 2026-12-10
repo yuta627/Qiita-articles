@@ -8,6 +8,8 @@ id: 9b48a63b11e649d4cc16
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 # こちらの記事について
 
@@ -25,9 +27,9 @@ ignorePublish: false
 
 ✅ [【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-2 単一系の量子情報](https://qiita.com/yutaki0702/items/0eb929817624292890ec)
 
-◻️ 【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-3 複数系の古典情報　(公開予定：未定)
+✅ [【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-3 複数系の古典情報]((https://qiita.com/yutaki0702/items/edf20c8fc975cc220a99))
 
-◻️ 【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-4 複数系の量子情報（公開予定：未定）
+✅ [【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-4 複数系の量子情報](https://qiita.com/yutaki0702/items/229538f148db53a32bda)
 
 #### 2. 量子アルゴリズムの基礎
 
