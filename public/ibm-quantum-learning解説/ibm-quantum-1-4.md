@@ -32,7 +32,7 @@ IBM Quantum Learning で学んだことを日本語でわかりやすくまと�
 - 前回までの記事
 　　　└── [#1-1 単一系の古典情報](https://qiita.com/yutaki0702/items/c7a2e5cb1320dc29a54f)
 　　　└── [#1-2 単一系の量子情報](https://qiita.com/yutaki0702/items/0eb929817624292890ec)
-　　　└── [#1-3 複数系の古典情報]()
+　　　└── [#1-3 複数系の古典情報](https://qiita.com/yutaki0702/items/edf20c8fc975cc220a99)
 
 # 複数系の量子情報を始める前に
 

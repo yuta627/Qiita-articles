@@ -16,7 +16,7 @@ posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
 # 本連載について
-IBM Quantum Learning で学んだことを日本語でわかりやすくまとめて連載しています。詳しくはこちら⇨[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-1 古典情報の基礎](https://qiita.com/yutaki0702/items/c7a2e5cb1320dc29a54f)
+IBM Quantum Learning で学んだことを日本語でわかりやすくまとめて連載しています。詳しくはこちら⇨[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #0 はじめに](https://qiita.com/yutaki0702/items/30549cc80b4b2a515c59)
 
 > ### 🎓 本連載の内容
 > - IBM Quantum Learning
@@ -29,6 +29,8 @@ IBM Quantum Learning で学んだことを日本語でわかりやすくまと�
 - ある程度の高校数学、高校物理
 - 行列計算とディラック記法
 　　　└── 記事はこちら(近日公開予定！フォローしてお待ちください)
+- 前回までの記事
+　　　└── [#1-1 単一系の古典情報](https://qiita.com/yutaki0702/items/c7a2e5cb1320dc29a54f)
 
 # 量子情報を始める前に
 
@@ -666,4 +668,4 @@ T = P_{\frac{\pi}{4}} = \pmatrix{1&0\\0&e^{\frac{i\pi}{4}}} = \pmatrix{1&0\\0&\f
 専門用語が増えてきましたが、一つ一つ確認し、着実にものにしていきましょう。
 
 **次回はこちら**
-(近日公開予定！フォローしてお待ちください)
+[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-3 複数系の古典情報](https://qiita.com/yutaki0702/items/edf20c8fc975cc220a99)

@@ -713,5 +713,5 @@ a, b, c, d \ge 0　　\cdots\text{②}
 今回は"古典"情報の基礎を扱いました。次回はついに量子情報を扱います。古典との対応関係を意識しながら学んでいきましょう。
 
 **次回はこちら**
-[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-2 量子情報の基礎](https://qiita.com/yutaki0702/items/0eb929817624292890ec)
+[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #1-2 単一系の量子情報](https://qiita.com/yutaki0702/items/0eb929817624292890ec)
 
