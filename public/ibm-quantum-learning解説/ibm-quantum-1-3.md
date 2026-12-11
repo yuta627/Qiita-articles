@@ -7,7 +7,7 @@ tags:
   - QISKIT
   - 量子情報
 private: false
-updated_at: '2026-12-11T00:04:33+09:00'
+updated_at: '2026-12-11T13:56:56+09:00'
 id: edf20c8fc975cc220a99
 organization_url_name: null
 slide: false
@@ -110,7 +110,7 @@ X = \begin{pmatrix}0&1\\1&0\end{pmatrix}
 
 の$2 \times 6 = 12$通りです。
 
-このように、2つの集合から1つずつ要素を取り出してペアにしたものを全部集めた集合を**直積集合（デカルト積）**といいます。
+このように、2つの集合から1つずつ要素を取り出してペアにしたものを全部集めた集合を**直積集合**（**デカルト積**）といいます。
 
 :::note
 用語：**直積集合（デカルト積）**
@@ -164,7 +164,11 @@ $(a, b)$のようにいちいちカッコとカンマを書くのは面倒なの
 
 ここで一つ、後々とても大事になる**約束事**があります。
 
-n個の系に名前をつけるとき、教材（とQiskit）では$\mathsf{X}_0, \mathsf{X}_1, \ldots, \mathsf{X}_{n-1}$と**0から**番号をつけ、**右から左へ**並べます。
+n個の系に名前をつけるとき、教材（とQiskit）では
+```math
+\mathsf{X}_0, \mathsf{X}_1, \ldots, \mathsf{X}_{n-1}
+```
+と**0から**番号をつけ、**右から左へ**並べます。
 
 ```math
 (\mathsf{X}_{n-1}, \ldots, \mathsf{X}_1, \mathsf{X}_0)
@@ -1088,7 +1092,11 @@ M \otimes N
 > ```math
 > P = \begin{pmatrix}1 & \frac{1}{2}\\0 & \frac{1}{2}\end{pmatrix}
 > ```
-> をXに、NOT操作$X = \begin{pmatrix}0&1\\1&0\end{pmatrix}$をYに、独立に行います。
+> をXに、NOT操作
+>```math
+>X = \pmatrix{0&1\\1&0}
+>```
+>をYに、独立に行います。
 > ```math
 > \begin{aligned}
 > P \otimes X
