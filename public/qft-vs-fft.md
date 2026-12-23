@@ -6,12 +6,12 @@ tags:
   - 量子アルゴリズム
   - 量子情報
   - フーリエ変換
-private: false
+private: true
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 > この記事は [量子コンピューター Advent Calendar 2026](https://qiita.com/advent-calendar/2026/quantum) 12/24の記事です！
