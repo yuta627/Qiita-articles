@@ -7,7 +7,7 @@ tags:
   - 量子情報
   - フーリエ変換
 private: true
-updated_at: '2026-12-23T22:57:27+09:00'
+updated_at: '2026-12-23T22:59:32+09:00'
 id: 3de87e06471181f7d037
 organization_url_name: null
 slide: false
