@@ -1,5 +1,5 @@
 ---
-title: '「量子フーリエ変換はFFTより指数関数的に速い」の但し書きを全部読んでみる'
+title: 「量子フーリエ変換はFFTより指数関数的に速い」の但し書きを全部読んでみる
 tags:
   - 初心者
   - 量子コンピュータ
@@ -7,11 +7,13 @@ tags:
   - 量子情報
   - フーリエ変換
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-23T17:48:03+09:00'
+id: 3de87e06471181f7d037
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 > この記事は [量子コンピューター Advent Calendar 2026](https://qiita.com/advent-calendar/2026/quantum) 12/24の記事です！
