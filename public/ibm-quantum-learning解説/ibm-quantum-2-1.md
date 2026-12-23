@@ -7,7 +7,7 @@ tags:
   - QISKIT
   - 量子情報
 private: true
-updated_at: '2026-12-23T18:21:10+09:00'
+updated_at: '2026-12-23T19:29:04+09:00'
 id: 9ac3cb42c68102af3c62
 organization_url_name: null
 slide: false
