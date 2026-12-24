@@ -33,19 +33,9 @@ agreed_posting_campaign_term: false
 
 #### 2. 量子アルゴリズムの基礎
 
-⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-1 量子クエリーアルゴリズム
-
-⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-2 量子アルゴリズムの基礎
-
-⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-3 位相推定と量子フーリエ変換
-
-⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-4 ショアのアルゴリズム
-
-⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-5 グローバーのアルゴリズム
-
 ### その他単体の記事
 
-- [「QFTはFFTより指数的に速い」は本当か？](https://qiita.com/yutaki0702/items/3de87e06471181f7d037) (量子コンピューター Advent Calendar 2026 シリーズ2 12/24)
+なし
 
 # 最後に
 

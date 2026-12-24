@@ -6,8 +6,8 @@ tags:
   - 量子アルゴリズム
   - 量子情報
   - フーリエ変換
-private: true
-updated_at: '2026-12-23T23:17:12+09:00'
+private: false
+updated_at: '2026-12-24T07:11:51+09:00'
 id: 3de87e06471181f7d037
 organization_url_name: null
 slide: false
