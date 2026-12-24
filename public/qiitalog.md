@@ -33,15 +33,15 @@ agreed_posting_campaign_term: false
 
 #### 2. 量子アルゴリズムの基礎
 
-⬜︎[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-1 量子クエリーアルゴリズム]()
+⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-1 量子クエリーアルゴリズム
 
-⬜︎[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-2 量子アルゴリズムの基礎]()
+⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-2 量子アルゴリズムの基礎
 
-⬜︎[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-3 位相推定と量子フーリエ変換]()
+⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-3 位相推定と量子フーリエ変換
 
-⬜︎[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-4 ショアのアルゴリズム]()
+⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-4 ショアのアルゴリズム
 
-⬜︎[【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-5 グローバーのアルゴリズム]()
+⬜︎【超初心者向け】最高の教材「IBM Quantum Learning」で始める量子情報 #2-5 グローバーのアルゴリズム
 
 ### その他単体の記事
 
