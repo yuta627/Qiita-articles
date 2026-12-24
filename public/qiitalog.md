@@ -45,7 +45,7 @@ agreed_posting_campaign_term: false
 
 ### その他単体の記事
 
-[「QFTはFFTより指数的に速い」は本当か？](https://qiita.com/yutaki0702/items/3de87e06471181f7d037) (量子コンピューター Advent Calendar 2026 シリーズ2 12/24)
+- [「QFTはFFTより指数的に速い」は本当か？](https://qiita.com/yutaki0702/items/3de87e06471181f7d037) (量子コンピューター Advent Calendar 2026 シリーズ2 12/24)
 
 # 最後に
 
